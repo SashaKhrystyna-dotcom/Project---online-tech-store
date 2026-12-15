@@ -31,3 +31,16 @@ font-size: 30px;
 .dropdown-item span {
     color: green;
 }
+
+
+
+
+.container-card1, .container-card2 {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+
+
+
