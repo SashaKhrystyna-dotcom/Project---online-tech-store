@@ -15,7 +15,12 @@ nav {
 }
 
 
-
+.navbar-nav {
+    margin: auto;
+}
+.form-control {
+    width: 220px;
+}
 
 .navbar .nav-link,
 .navbar .navbar-brand {
@@ -64,7 +69,7 @@ font-size: 30px;
 
 
 h1 {
-    color: white;
+    color: green;
     text-align: center;
     margin-top: 30px;
 }
