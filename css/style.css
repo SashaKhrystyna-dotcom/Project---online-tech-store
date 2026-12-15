@@ -48,3 +48,11 @@ h1 {
     color: white;
     text-align: center;
 }
+
+.container-card1 .card .card-text span {
+    color: red;
+}
+
+.container-card2 .card .card-text span {
+    color: red;
+}
