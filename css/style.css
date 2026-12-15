@@ -1,5 +1,7 @@
 body {
-    background-color: black;
+    background-image: url(https://img.magnific.com/premium-photo/grunge-dark-green-black-distressed-background_1043168-35967.jpg?semt=ais_hybrid&w=740&q=80);
+    background-repeat: no-repeat;
+    background-size: cover;
 }
 
 
@@ -11,6 +13,8 @@ body {
 nav {
     background-color: rgb(43, 41, 41);
 }
+
+
 
 
 .navbar .nav-link,
@@ -39,9 +43,25 @@ font-size: 30px;
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
+    text-align: center;
 }
 
+.container-card1 .card {
+    background-color: rgb(43, 41, 41);
+    color: white;
+    border: 5px double green;
+    margin-top: 30px;
+    margin-left: 40px;
+    margin-bottom: 20px;
+    
+}
 
+.container-card2 .card {
+     background-color: rgb(43, 41, 41);
+     color: white;
+     border: 5px double green;
+     margin-left: 40px;
+}
 
 
 h1 {
@@ -56,3 +76,7 @@ h1 {
 .container-card2 .card .card-text span {
     color: red;
 }
+
+
+
+
