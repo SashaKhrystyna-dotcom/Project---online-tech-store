@@ -4,20 +4,14 @@ body {
     background-size: cover;
 }
 
-
-
-
-
-
-
 nav {
     background-color: rgb(43, 41, 41);
 }
 
-
 .navbar-nav {
     margin: auto;
 }
+
 .form-control {
     width: 220px;
 }
@@ -28,23 +22,20 @@ nav {
 }
 
 
-
 .container-fluid .navbar-brand span {
     color: green;
 }
 
 .container-fluid .navbar-brand {
-font-size: 30px;
+    font-size: 30px;
 }
 
 .dropdown-item span {
     color: green;
 }
 
-
-
-
-.container-card1, .container-card2 {
+.container-card1,
+.container-card2 {
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
@@ -57,14 +48,14 @@ font-size: 30px;
     border: 5px double green;
     margin-left: 50px;
     margin-bottom: 20px;
-    
+
 }
 
 .container-card2 .card {
-     background-color: rgb(43, 41, 41);
-     color: white;
-     border: 5px double green;
-     margin-left: 50px;
+    background-color: rgb(43, 41, 41);
+    color: white;
+    border: 5px double green;
+    margin-left: 50px;
 }
 
 
@@ -76,18 +67,19 @@ h1 {
 
 .container-card1 .card .card-text span {
     color: red;
+    font-size: 20px;
 }
 
 .container-card2 .card .card-text span {
     color: red;
+    font-size: 20px;
 }
-
 
 
 .footer {
     padding: 20px;
     text-align: center;
-   background-color: rgb(43, 41, 41);
+    background-color: rgb(43, 41, 41);
     display: flex;
     align-items: center;
     color: white;
@@ -112,4 +104,3 @@ h1 {
 .footer .Cookie {
     flex: 25%;
 }
-
