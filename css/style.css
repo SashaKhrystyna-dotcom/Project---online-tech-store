@@ -1,0 +1,33 @@
+body {
+    background-color: black;
+}
+
+
+
+
+
+
+
+nav {
+    background-color: rgb(43, 41, 41);
+}
+
+
+.navbar .nav-link,
+.navbar .navbar-brand {
+    color: white !important;
+}
+
+
+
+.container-fluid .navbar-brand span {
+    color: green;
+}
+
+.container-fluid .navbar-brand {
+font-size: 30px;
+}
+
+.dropdown-item span {
+    color: green;
+}
